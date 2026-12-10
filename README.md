@@ -10,15 +10,7 @@
 
  <div align="center">
 
-&#x20;\<div align="center">
-
-&#x20;\<div align="center">
-
-<div align="center">
-
- <div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,react,bootstrap,tailwind,materialui,shadcn,nodejs,express,mongodb,mysql,sqlite,prisma,redis,aws,vercel,docker,nginx,jest,git,github&theme=dark" alt="Technical Skills"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,bootstrap,tailwind,materialui,nodejs,express,mongodb,mysql,sqlite,prisma,redis,aws,vercel,docker,nginx,jest,git,github&theme=dark" alt="Technical Skills"/>
 
 </div>
 
