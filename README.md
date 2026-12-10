@@ -8,9 +8,9 @@
 
 ---
 
-<div align="center">
+ <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,mysql,postgres,firebase,redis,html,css,tailwind,bootstrap,git,postman&theme=dark" alt="Technology Stack"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,bootstrap,tailwind,materialui,shadcn,nodejs,express,mongodb,mysql,sqlite,prisma,redis,aws,vercel,docker,nginx,jest,git,github&theme=dark" alt="Technical Skills"/>
 
 </div>
 
