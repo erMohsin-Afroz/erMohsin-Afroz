@@ -14,45 +14,45 @@
 
 ### 💻 Technical Skills
 
-**Programming Languages**
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=js,ts&theme=dark](https://skillicons.dev/icons?i=js,ts\&theme=dark)" />
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+<h3>💻 Technical Skills</h3>
 
-**Frontend Development**
+<p><b>Programming Languages</b></p>
+<img src="https://skillicons.dev/icons?i=js,ts&theme=dark" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
-\<img src="[https://skillicons.dev/icons?i=react,bootstrap,tailwind,materialui&theme=dark](https://skillicons.dev/icons?i=react,bootstrap,tailwind,materialui\&theme=dark)" />
-\<img src="[https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white](https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge\&logo=shadcnui\&logoColor=white)" />
+<p><b>Frontend Development</b></p>
+<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,materialui&theme=dark" />
+<img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
 
-**State Management & Data Fetching**
+<p><b>State Management & Data Fetching</b></p>
+<img src="https://img.shields.io/badge/Zustand-453F39?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
 
-\<img src="[https://img.shields.io/badge/Zustand-453F39?style=for-the-badge](https://img.shields.io/badge/Zustand-453F39?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge\&logo=reactquery\&logoColor=white)" />
+<p><b>Backend Development</b></p>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
 
-**Backend Development**
+<p><b>Databases & ORM/ODM</b></p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,prisma,redis&theme=dark" />
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" />
-\<img src="[https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)" />
+<p><b>Cloud & Deployment</b></p>
+<img src="https://skillicons.dev/icons?i=aws,cloudflare,vercel,docker,nginx&theme=dark" />
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
+<img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
 
-**Databases & ORM/ODM**
+<p><b>Testing & Code Quality</b></p>
+<img src="https://skillicons.dev/icons?i=jest&theme=dark" />
+<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
+<img src="https://img.shields.io/badge/Husky-000000?style=for-the-badge&logo=git&logoColor=white" />
 
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite,prisma,redis&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,sqlite,prisma,redis\&theme=dark)" /> \<img src="[https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge\&logo=mongoose\&logoColor=white)" />
+<p><b>Version Control</b></p>
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
 
-**Cloud & Deployment**
-
-\<img src="[https://skillicons.dev/icons?i=aws,cloudflare,vercel,docker,nginx,apache&theme=dark](https://skillicons.dev/icons?i=aws,cloudflare,vercel,docker,nginx,apache\&theme=dark)" /> \<img src="[https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge\&logo=cloudinary\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge\&logo=hostinger\&logoColor=white)" />
-
-**Testing & Code Quality**
-
-\<img src="[https://skillicons.dev/icons?i=jest&theme=dark](https://skillicons.dev/icons?i=jest\&theme=dark)" />
-\<img src="[https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge\&logo=sonarqube\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Husky-000000?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Husky-000000?style=for-the-badge\&logo=git\&logoColor=white)" />
-
-**Version Control**
-
-\<img src="[https://skillicons.dev/icons?i=git,github&theme=dark](https://skillicons.dev/icons?i=git,github\&theme=dark)" />
-
-\</div>
+</div>
 
 
 <br/>
